@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Automatic Night Light System Using BC547 or IC7400"
+type: software
+authors:
+  - family-names: "Sayed"
+    given-names: "Md. Abu"
+    email: "sayed2cse@gmail.com"
+    affiliation: "Dept. of Computer Science and Engineering, European University of Bangladesh"
+    city: "Dhaka"
+    country: BD
+version: "0.1.0"
+date-released: "2026-12-12"
